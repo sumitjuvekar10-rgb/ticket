@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Digital Ticket System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🎟️ Digital Ticket System</h1>
+
+    <label>Name of Visitor</label>
+    <input type="text" id="name" placeholder="Enter name">
+
+    <label>Age</label>
+    <input type="number" id="age" placeholder="Enter age">
+
+    <label>Number of Visitors</label>
+    <input type="number" id="visitors" placeholder="Enter number">
+
+    <button onclick="calculateAmount()">Calculate Amount</button>
+
+    <h2>Total Amount: <span id="total">₹ 0</span></h2>
+
+    <button class="pay">Pay with QR</button>
+
+    <div class="rules">
+        <h3>Do's and Don'ts</h3>
+        <p>✔ Follow park rules</p>
+        <p>❌ Do not tease or feed animals</p>
+        <p>✔ Maintain distance from barriers</p>
+    </div>
+
+    <div class="caution">
+        <strong>Caution:</strong><br>
+        Conserve, Protect, Preserve.<br>
+        Celebrate Wildlife.
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
